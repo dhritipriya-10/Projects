@@ -21,3 +21,23 @@ Winnings and balance are updated dynamically until the player chooses to quit.
 - Python
 - Random module
 - Console-based input/output
+
+
+
+### 📰 Fake News Headline Generator
+
+A beginner-friendly Python mini project that generates entertaining fake news headlines by randomly combining subjects, actions, and places. This project helps practice core programming fundamentals like lists, loops, conditional statements, string formatting, user input handling, and the Python random module.
+
+The program continuously creates unique “breaking news” style headlines and allows users to generate multiple results until they choose to exit. It is designed to improve logical thinking, creativity, and basic console-based application development skills.
+
+#### Features:
+- Random headline generation
+- Interactive user input
+- Loop-based continuous execution
+- Fun and creative output
+
+#### Technologies Used:
+- Python
+- Random module
+- Console-based input/output
+
